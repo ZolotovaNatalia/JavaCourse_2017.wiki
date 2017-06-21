@@ -19,4 +19,5 @@ Java is owned by a company called Oracle, so you need to head over to Oracle's w
 Oracle provides JDK, that includes the JRE, so you do not have to download both separately.
 To download it go here : [JDK ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
+After downloading you need to install JDK. 
 
