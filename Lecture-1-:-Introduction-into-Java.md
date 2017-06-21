@@ -19,5 +19,11 @@ Java is owned by a company called Oracle, so you need to head over to Oracle's w
 Oracle provides JDK, that includes the JRE, so you do not have to download both separately.
 To download it go here : [JDK ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
-After downloading you need to install JDK. 
+After downloading you need to install JDK. If you use Windows, just execute .exe file and follow the instructions.
+
+Then, you have to determine environment variable. You can find how to set environment variable here : [Environment Variables](https://www.java.com/en/download/help/path.xml).
+In the system variables create JAVA_HOME and set the path to the jdk (for example: C:\Program Files\Java\jdk1.8.0_91) and add this variable to the PATH variable : %JAVA_HOME%\bin. 
+This is it. Now you can open the command line at write your first program.
+
+
 
