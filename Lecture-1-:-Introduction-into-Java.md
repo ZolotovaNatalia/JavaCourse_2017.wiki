@@ -1,4 +1,4 @@
 # Introduction into Java
 
 
-Welcome to the JavaCource_2017 wiki!
+Welcome to the JavaCourse_2017 wiki!
