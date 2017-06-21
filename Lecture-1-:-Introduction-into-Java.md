@@ -16,14 +16,38 @@ For more information see here : [Java Programming Language](https://en.wikipedia
 Java is platform independent. This means that it will run on just about any operating system. So whether your computer runs Windows, Linux, Mac OS, it's all the same to Java! The reason it can run on any operating system is because of the Java Virtual Machine. The Virtual Machine is a program that processes all your code correctly. So you need to install this program (Virtual Machine) before you can run any Java code.
 Java is owned by a company called Oracle, so you need to head over to Oracle's website to get the Java Virtual Machine, also known as the Java Runtime Environment (JRE). This will help you to run Java programs, but not develop them. Since, we want to create our own applications, we need the Java Software Development Kit as well. It includes tools useful for developing and testing programs written in the Java programming language and running on the Java platform.
 
+### Install JDK and set Environment Variable
 Oracle provides JDK, that includes the JRE, so you do not have to download both separately.
 To download it go here : [JDK ](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 After downloading you need to install JDK. If you use Windows, just execute .exe file and follow the instructions.
 
 Then, you have to determine environment variable. You can find how to set environment variable here : [Environment Variables](https://www.java.com/en/download/help/path.xml).
+
 In the system variables create JAVA_HOME and set the path to the jdk (for example: C:\Program Files\Java\jdk1.8.0_91) and add this variable to the PATH variable : %JAVA_HOME%\bin. 
+
 This is it. Now you can open the command line at write your first program.
 
+### Writing the first program "Hello, World!"
+Three steps in programming:
+* Create source code with the extension .java
+* Compile it to transform from Java language into Java Byte Code, that is understandable to Java Virtual Machine
+* Execute/Run your program
 
+To write your first program you can use any text editor, for example NotePad. Write the following text into a new text file and save it with the name HelloWorld and .java extension:
+```java
+public class HelloWorld {
+  public static void main(String[] args) {
+     System.out.println("Hello World!");
+  }
+}    
+```
+This program prints "Hello World!"
+Names for the file and for the class should be equal. In our case HelloWorld. Don't use spaces in names - it's not allowed in Java. For now, don't pay attention on what is written in the code sample. It will be explained later. 
+
+No you need to compile your source code to transform it into Java Byte Code. This can be done, by using java compiler javac. 
+
+Open command line and go to the directory with your source code. Type 'javac HelloWorld.java' and press Enter. No you can see, that a new file is created HelloWorld.class. This is binary file that can be executed by Java Machine. 
+
+Now run your program by entering in the command line: java HelloWorld. You can notice that this time we use command "java". This command run JVM and loads the program into JVM. 
 
