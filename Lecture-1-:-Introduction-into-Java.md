@@ -51,3 +51,4 @@ Open command line and go to the directory with your source code. Type 'javac Hel
 
 Now run your program by entering in the command line: java HelloWorld. You can notice that this time we use command "java". This command run JVM and loads the program into JVM. 
 
+### Working with Eclipse IDE
