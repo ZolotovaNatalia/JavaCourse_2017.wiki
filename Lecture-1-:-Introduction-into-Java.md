@@ -69,4 +69,8 @@ For more information see here : [Eclipse IDE](https://en.wikipedia.org/wiki/Ecli
 You can download Eclipse IDE from the site Eclipse : [Eclipse Download](https://www.eclipse.org/downloads/eclipse-packages/). Choose the platform that you use and press Download. 
 
 After downloading install as a normal program. If you use Windows, just execute .exe file. 
-After installation, open Eclipse IDE. 
+
+After installation, open Eclipse IDE. You can be asked to choose the Workspace. This is basically a folder, where you will keep all your programs. Choose any folder as a Workspace. If you want to change the workspace, you can change it easelly directly in the Eclipse IDE. 
+
+Open Eclipse: 
+![Eclipse IDE](https://pp.userapi.com/c840220/v840220973/e8df/tUn-pTznzR0.jpg)
