@@ -73,4 +73,25 @@ After downloading install as a normal program. If you use Windows, just execute 
 After installation, open Eclipse IDE. You can be asked to choose the Workspace. This is basically a folder, where you will keep all your programs. Choose any folder as a Workspace. If you want to change the workspace, you can change it easelly directly in the Eclipse IDE. 
 
 Open Eclipse: 
+
 ![Eclipse IDE](https://pp.userapi.com/c840220/v840220973/e8df/tUn-pTznzR0.jpg)
+
+In the Welcome tab you can see different tutorials that can help you to start using Eclipse IDE and create Java programs. 
+Press "Create a Hello World application". On the right side you will see a tab "Welcome" with the instruction how to create your first project. 
+
+![HelloWorld](https://pp.userapi.com/c840220/v840220973/e8e9/LQoLGifT1Y0.jpg)
+
+But before start programming in the Eclipse, be sure that it knows which JRE to use. Go into "Windows" -> "Preferences" -> "Java" -> "Installed JREs". 
+
+![Eclipse JRE](https://pp.userapi.com/c840220/v840220973/e8f3/gehTB8AidGA.jpg)
+
+Here you should see the list with installed JRE. If you have here no JRE, you need to add one. 
+
+Press "Add" -> "Standart VM" -> "Next".
+
+In "JRE home" choose Dicrectory where your JDK locates: 
+
+![Eclipse JDK](https://pp.userapi.com/c840220/v840220973/e904/C-230MExEzY.jpg)
+
+
+  
