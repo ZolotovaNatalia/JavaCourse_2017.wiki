@@ -60,3 +60,13 @@ Open command line and go to the directory with your source code. Type 'javac Hel
 Now run your program by entering in the command line: java HelloWorld. You can notice that this time we use command "java". This command run JVM and loads the program into JVM. 
 
 ### Working with Eclipse IDE
+Eclipse is an integrated development environment (IDE) used in computer programming, and is the most widely used Java IDE.
+It consists of a source code editor, build automation tools and a debugger and has intelligent code completion. It helps developers to write their programs in fast and effective way.
+
+For more information see here : [Eclipse IDE](https://en.wikipedia.org/wiki/Eclipse_(software))
+
+### Download and install Eclipse IDE
+You can download Eclipse IDE from the site Eclipse : [Eclipse Download](https://www.eclipse.org/downloads/eclipse-packages/). Choose the platform that you use and press Download. 
+
+After downloading install as a normal program. If you use Windows, just execute .exe file. 
+After installation, open Eclipse IDE. 
