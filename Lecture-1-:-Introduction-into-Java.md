@@ -93,5 +93,10 @@ In "JRE home" choose Dicrectory where your JDK locates:
 
 ![Eclipse JDK](https://pp.userapi.com/c840220/v840220973/e904/C-230MExEzY.jpg)
 
+Now you are ready to create your first project!
 
-  
+In order to make yourself comfortable with your Workspace, please close the unnecessary tabs and leave only "Package Explore" and "Welcome". 
+
+In the Welcome tab you can find a step-by-step instruction hoe to create and run a HelloWorld Java application. In Java class HelloWorld write the code, that was described above. Run it and see that in "Hello, World!" was printed in the console tab at the bottom.
+
+Congratulation! You've learnt how to configure environment for Java development, create and run your first java application in Eclipse IDE.  
