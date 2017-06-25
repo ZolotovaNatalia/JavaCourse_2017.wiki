@@ -3,7 +3,7 @@ Java is a computer programming language. It is intended to let application devel
 As of 2016, Java is one of the most popular programming languages in use, with a reported 9 million developers.
 
 ### History
-JAVA was developed by Sun Microsystems Inc in 1991, later acquired by Oracle Corporation. It was conceived by James Gosling and Patrick Naughton. Java was originally designed for interactive television, but it was too advanced for the digital cable television industry at the time. Gosling designed Java with a C/C++-style syntax that system and application programmers would find familiar.
+JAVA was developed by Sun Microsystems Inc in 1995, later acquired by Oracle Corporation. It was conceived by James Gosling and Patrick Naughton. Java was originally designed for interactive television, but it was too advanced for the digital cable television industry at the time. Gosling designed Java with a C/C++-style syntax that system and application programmers would find familiar.
 
 Possibilities of Java:
 1) Desktop applications - everything that we can load from the Internet and install on our local computer
