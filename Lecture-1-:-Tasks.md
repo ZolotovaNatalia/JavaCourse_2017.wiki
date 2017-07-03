@@ -1,4 +1,4 @@
-# Task: Echo
+# Task 0: Echo
 
 Echo is a simple program that reads the input arguments and prints them concatenated to the console, e.g.:
 
