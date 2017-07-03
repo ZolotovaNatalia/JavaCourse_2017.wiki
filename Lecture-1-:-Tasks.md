@@ -13,6 +13,7 @@ This is a simple task to teach you how to
 * use variables
 * use foreach loops
 * print outputs to the console
+* organize your project
 
 ## Preperation
 
