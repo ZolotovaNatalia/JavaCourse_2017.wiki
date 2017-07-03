@@ -36,12 +36,13 @@ If everything works fine, you should see no further messages and the bin directo
 The class file is the output of the compilation process and is written in the java byte code language which
 can be understood by the JVM.
 
+The `-sourcepath` option tells javac where to find the dependencies of your program (other source files). The `-d` determines the target directory in which the compilation output should be stored to. The last argument(s) are the source files you want to compile now. In most cases it is enough to compile the entry point of your application. All of its dependencies will be compiled automatically. For further information about the options, you can type `java` without any options. This will cause the help page to be printed out to the console.
+
 ```bash
 # assuming you are in your projects root directory
 java -classpath bin Echo hello world
 ```
-This will tell the JVM to execute your program. If you don't understand what the javac and java program options mean,
-you can type the name of the program without any options (e.g. `javac`).
-This will cause the help page to be printed to the console.
+The `-classpath` option will tell java where it can find the class files - the compilation results of the previous step. In this case they lie in the `bin` directory. The next argument `Echo` is the name of the class containing the main-method. The remaining arguments are forwarded to you application as input arguments.
+
 
 You can find the solution to this task here: https://github.com/ZolotovaNatalia/JavaCourse_2017/tree/master/lecture1/tasks/echo
