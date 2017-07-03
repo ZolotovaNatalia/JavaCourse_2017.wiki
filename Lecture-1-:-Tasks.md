@@ -28,7 +28,7 @@ Then you can start coding.
 After you finished, you can start to compile and execute your code.
 However, I recommend to compile the code as early as possible to find and fix compile errors right away.
 
-## Compilation and exectuion
+## Compilation and execution
 
 ```bash
 # assuming you are in your projects root directory and your class with the main-method is called Echo.java
@@ -40,6 +40,7 @@ can be understood by the JVM.
 
 The `-sourcepath` option tells javac where to find the dependencies of your program (other source files). The `-d` determines the target directory in which the compilation output should be stored to. The last argument(s) are the source files you want to compile now. In most cases it is enough to compile the entry point of your application. All of its dependencies will be compiled automatically. For further information about the options, you can type `java` without any options. This will cause the help page to be printed out to the console.
 
+To execute your program, type
 ```bash
 # assuming you are in your projects root directory
 java -classpath bin Echo hello world
