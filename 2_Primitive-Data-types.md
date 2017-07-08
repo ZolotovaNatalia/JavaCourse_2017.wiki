@@ -32,51 +32,12 @@ All these types differ from each other by possible values and memory that they o
 ### Arithmetic Operators
 Arithmetic operators refer to the standard mathematical operators: addition, subtraction, multiplication, and division. 
 Assume we have two integer variable ```A = 10``` and ```B = 20```, then
-<md-table-container>
-  <table md-table>
-    <thead md-head>
-      <tr md-row>
-        <th md-column style="min-width: 100px">Operator</th>
-        <th md-column>Description</th>
-        <th md-column>Example</th>
-        </tr>
-    </thead>
-    <tbody md-body>
-      <tr md-row >
-        <td md-cell>+ (Addition)</td>
-        <td md-cell>Adds values on either side of the operator.</td>
-        <td md-cell>A + B will give 30</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>- (Subtraction)</td>
-        <td md-cell>Subtracts right-hand operand from left-hand operand.</td>
-        <td md-cell>A - B will give -10</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>* (Multiplication)</td>
-        <td md-cell>Multiplies values on either side of the operator.</td>
-        <td md-cell>A * B will give 200</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>/ (Division)</td>
-        <td md-cell>Divides left-hand operand by right-hand operand.</td>
-        <td md-cell>B / A will give 2</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>% (Modulus)</td>
-        <td md-cell>Divides left-hand operand by right-hand operand and returns remainder.</td>
-        <td md-cell>B % A will give 0</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>++ (Increment)</td>
-        <td md-cell>Increases the value of operand by 1.</td>
-        <td md-cell>B++ gives 21</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>-- (Decrement)</td>
-        <td md-cell>Decreases the value of operand by 1.</td>
-        <td md-cell>B-- gives 19</td>
-      </tr>
-    </tbody>
-  </table>
-</md-table-container>
+| Operator           | Description                                                            | Example             |
+|--------------------|------------------------------------------------------------------------|---------------------|
+| + (Addition)       | Adds values on either side of the operator.                            | A + B will give 30  |
+| - (Subtraction)    | Subtracts right-hand operand from left-hand operand.                   | A - B will give -10 |
+| * (Multiplication) | Multiplies values on either side of the operator.                      | A * B will give 200 |
+| / (Division)       | Divides left-hand operand by right-hand operand.                       | B / A will give 2   |
+| % (Modulus)        | Divides left-hand operand by right-hand operand and returns remainder. | B % A will give 0   |
+| ++ (Increment)     | Increases the value of operand by 1.                                   | B++ gives 21        |
+| -- (Decrement)     | Decreases the value of operand by 1.                                   | B-- gives 19        |
