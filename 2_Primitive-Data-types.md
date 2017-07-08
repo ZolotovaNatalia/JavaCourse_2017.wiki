@@ -1,6 +1,10 @@
 ### Definition of variables
 Programmers work by manipulating data placed in memory. The data can be numbers, text, objects, pointers to other memory areas, and more besides. The data is given a name, so that it can be re-called whenever it is need. The name, and its value, is known as a Variable. 
 Since Java is a strongly typed language, each variable should have a type.
+You can call them almost anything you like, but there are a few rules:
+* Variable names can't start with a number. So ```myVariable``` is OK, but not ```1myVariable``` . You can have numbers elsewhere in the variable name, just not at the start: ```myVariable1``` , ```my1Variable```.
+* Variable names can't be the same as Java keywords. There are quite a lot of these: public, private, void, static etc. You can find the whole list here: [Java keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
+* You can't have spaces or points in your variable names. The variable declaration ```int my Variable```  will get you an error. We've used the underscore character, but it's common practise to have the first word start with a lowercase letter and the second or subsequent words in uppercase: ```myVariable```. If you put a comma in the name it is considered as a declaration of two variables : ```int my,Variable``` will create two variables ```int my``` and ```int Variable```.
 
 ### Numbers
 In Java You can store a number in different ways. Whole numbers such as 1, 3, 10, 12, etc, are stored using the **byte**, **shor**, **int** or **long** variable. (The int stands for integer.) Floating point numbers like 8.4, 10.5, 12.8, etc, are stored using the **double** or **float** variable. You do the storing with an equals sign ( = ). 
