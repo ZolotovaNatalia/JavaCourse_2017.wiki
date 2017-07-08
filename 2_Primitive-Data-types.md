@@ -18,49 +18,16 @@ double number3 = 10.45;
 float number4 = 13.78;
 ```
 All these types differ from each other by possible values and memory that they occupy. 
-<md-table-container>
-  <table md-table>
-    <thead md-head>
-      <tr md-row>
-        <th md-column>Type</th>
-        <th md-column>Size</th>
-        <th md-column>Range of values that can be stored)</th>
-        </tr>
-    </thead>
-    <tbody md-body>
-      <tr md-row >
-        <td md-cell>byte</td>
-        <td md-cell>1 byte</td>
-        <td md-cell>−128 to 127</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>short</td>
-        <td md-cell>2 bytes</td>
-        <td md-cell>−32768 to 32767</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>int</td>
-        <td md-cell>4 bytes</td>
-        <td md-cell>−2,147,483,648 to 2,147,483,647</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>long</td>
-        <td md-cell>8 bytes</td>
-        <td md-cell>9,223,372,036,854,775,808 to 9,223,372,036,854,755,807</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>float</td>
-        <td md-cell>4 bytes</td>
-        <td md-cell>3.4e−038 to 3.4e+038</td>
-      </tr>
-      <tr md-row >
-        <td md-cell>double</td>
-        <td md-cell>8 bytes</td>
-        <td md-cell>1.7e−308 to 1.7e+038</td>
-      </tr>
-    </tbody>
-  </table>
-</md-table-container>
+
+| Type   | Size    | Range of values that can be stored)                    |
+|--------|---------|--------------------------------------------------------|
+| byte   | 1 byte  | −128 to 127                                            |
+| short  | 2 bytes | −32768 to 32767                                        |
+| int    | 4 bytes | −2,147,483,648 to 2,147,483,647                        |
+| long   | 8 bytes | 9,223,372,036,854,775,808 to 9,223,372,036,854,755,807 |
+| float  | 4 bytes | 3.4e−038 to 3.4e+038                                   |
+| double | 8 bytes | 1.7e−308 to 1.7e+038                                   |
+
 
 ### Arithmetic Operators
 Arithmetic operators refer to the standard mathematical operators: addition, subtraction, multiplication, and division. 
