@@ -43,10 +43,16 @@ Assume we have two integer variable ```A = 10``` and ```B = 20```:
 | ++ (Increment)     | Increases the value of operand by 1.                                   | B++ gives 21        |
 | -- (Decrement)     | Decreases the value of operand by 1.                                   | B-- gives 19        |
 
-### Char
+### Char and String
 Char data type is used to store any character: ```char letterA = 'A' ```. 
+
+Strings, which are widely used in Java programming, are a sequence of characters. In Java programming language, strings are treated as objects, but we will talk about it on the next lessons. For now it is enough to know how to create a variable of the type String: ```String myText = "This is a text"```.
 
 ### Boolean
 This data type is used for simple flags that track true/false conditions. Boolean variable can have only two values: true or false. Default value is false. 
 Example: ```boolean one = true```.
+
+### Have fun with primitive types! 
+We recommend you to play with different data types by creating variables and performing arithmetic operations with them.
+You can do it in the method ```main()``` that was discussed in the [first lecture](https://github.com/ZolotovaNatalia/JavaCourse_2017/wiki/1_Introduction-into-Java). 
 
