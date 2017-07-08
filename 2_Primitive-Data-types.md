@@ -12,7 +12,7 @@ long number2 = 100;
 double number3 = 10.45;
 float number4 = 13.78;
 ```
-All these types differ from each other by possible values and reserved area allocated in memory. 
+All these types differ from each other by possible values and memory that they occupy. 
 
 <md-table-container>
   <table md-table>
