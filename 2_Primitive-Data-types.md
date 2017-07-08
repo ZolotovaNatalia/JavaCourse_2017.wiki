@@ -31,7 +31,8 @@ All these types differ from each other by possible values and memory that they o
 
 ### Arithmetic Operators
 Arithmetic operators refer to the standard mathematical operators: addition, subtraction, multiplication, and division. 
-Assume we have two integer variable ```A = 10``` and ```B = 20```, then
+Assume we have two integer variable ```A = 10``` and ```B = 20```:
+
 | Operator           | Description                                                            | Example             |
 |--------------------|------------------------------------------------------------------------|---------------------|
 | + (Addition)       | Adds values on either side of the operator.                            | A + B will give 30  |
@@ -41,3 +42,11 @@ Assume we have two integer variable ```A = 10``` and ```B = 20```, then
 | % (Modulus)        | Divides left-hand operand by right-hand operand and returns remainder. | B % A will give 0   |
 | ++ (Increment)     | Increases the value of operand by 1.                                   | B++ gives 21        |
 | -- (Decrement)     | Decreases the value of operand by 1.                                   | B-- gives 19        |
+
+### Char
+Char data type is used to store any character: ```char letterA = 'A' ```. 
+
+### Boolean
+This data type is used for simple flags that track true/false conditions. Boolean variable can have only two values: true or false. Default value is false. 
+Example: ```boolean one = true```.
+
