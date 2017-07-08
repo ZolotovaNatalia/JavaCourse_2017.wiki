@@ -18,7 +18,6 @@ double number3 = 10.45;
 float number4 = 13.78;
 ```
 All these types differ from each other by possible values and memory that they occupy. 
-
 <md-table-container>
   <table md-table>
     <thead md-head>
@@ -77,22 +76,22 @@ Assume we have two integer variable ```A = 10``` and ```B = 20```, then
     </thead>
     <tbody md-body>
       <tr md-row >
-        <td md-cell>+(Addition)</td>
+        <td md-cell>+ (Addition)</td>
         <td md-cell>Adds values on either side of the operator.</td>
         <td md-cell>A + B will give 30</td>
       </tr>
       <tr md-row >
-        <td md-cell>-(Subtraction)</td>
+        <td md-cell>- (Subtraction)</td>
         <td md-cell>Subtracts right-hand operand from left-hand operand.</td>
         <td md-cell>A - B will give -10</td>
       </tr>
       <tr md-row >
-        <td md-cell>*(Multiplication)</td>
+        <td md-cell>* (Multiplication)</td>
         <td md-cell>Multiplies values on either side of the operator.</td>
         <td md-cell>A * B will give 200</td>
       </tr>
       <tr md-row >
-        <td md-cell>/(Division)</td>
+        <td md-cell>/ (Division)</td>
         <td md-cell>Divides left-hand operand by right-hand operand.</td>
         <td md-cell>B / A will give 2</td>
       </tr>
@@ -102,12 +101,12 @@ Assume we have two integer variable ```A = 10``` and ```B = 20```, then
         <td md-cell>B % A will give 0</td>
       </tr>
       <tr md-row >
-        <td md-cell>++(Increment)</td>
+        <td md-cell>++ (Increment)</td>
         <td md-cell>Increases the value of operand by 1.</td>
         <td md-cell>B++ gives 21</td>
       </tr>
       <tr md-row >
-        <td md-cell>--(Decrement)</td>
+        <td md-cell>-- (Decrement)</td>
         <td md-cell>Decreases the value of operand by 1.</td>
         <td md-cell>B-- gives 19</td>
       </tr>
