@@ -54,5 +54,25 @@ Example: ```boolean one = true```.
 
 ### Have fun with primitive types! 
 We recommend you to play with different data types by creating variables and performing arithmetic operations with them.
-You can do it in the method ```main()``` that was discussed in the [first lecture](https://github.com/ZolotovaNatalia/JavaCourse_2017/wiki/1_Introduction-into-Java). 
+You can do it in the method ```main()``` and print a result using ```System.out.println();``` that was discussed in the [first lecture](https://github.com/ZolotovaNatalia/JavaCourse_2017/wiki/1_Introduction-into-Java). 
+
+For example: 
+```
+	public static void main(String[] args){
+		int a = 1;
+		int b = 10;
+		double c = 12.59;
+		double d = 15.30;
+			
+		System.out.println(a + b);
+		System.out.println(a + d);
+		System.out.println(c + d);
+		
+		String name = "Pater";
+		int age = 10;
+		System.out.println("My name is " + name + ". I have " + age + " cats.");
+	}
+```
+
+
 
