@@ -69,7 +69,7 @@ Assume we have two integer variable ```A = 10``` and ```B = 20```, then
   <table md-table>
     <thead md-head>
       <tr md-row>
-        <th md-column>Operator</th>
+        <th md-column style="min-width: 100px">Operator</th>
         <th md-column>Description</th>
         <th md-column>Example</th>
         </tr>
