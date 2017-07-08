@@ -5,6 +5,7 @@ You can call them almost anything you like, but there are a few rules:
 * Variable names can't start with a number. So ```myVariable``` is OK, but not ```1myVariable``` . You can have numbers elsewhere in the variable name, just not at the start: ```myVariable1``` , ```my1Variable```.
 * Variable names can't be the same as Java keywords. There are quite a lot of these: public, private, void, static etc. You can find the whole list here: [Java keywords](https://en.wikipedia.org/wiki/List_of_Java_keywords)
 * You can't have spaces or points in your variable names. The variable declaration ```int my Variable```  will get you an error. We've used the underscore character, but it's common practise to have the first word start with a lowercase letter and the second or subsequent words in uppercase: ```myVariable```. If you put a comma in the name it is considered as a declaration of two variables : ```int my,Variable``` will create two variables ```int my``` and ```int Variable```.
+* Variable names are case sensitive. So ```myVariable``` and ```Myvariableare``` are different variable names.
 
 ### Numbers
 In Java You can store a number in different ways. Whole numbers such as 1, 3, 10, 12, etc, are stored using the **byte**, **shor**, **int** or **long** variable. (The int stands for integer.) Floating point numbers like 8.4, 10.5, 12.8, etc, are stored using the **double** or **float** variable. You do the storing with an equals sign ( = ). 
@@ -62,6 +63,54 @@ All these types differ from each other by possible values and memory that they o
   </table>
 </md-table-container>
 
-
-
-
+### Arithmetic Operators
+Arithmetic operators refer to the standard mathematical operators: addition, subtraction, multiplication, and division. 
+Assume we have two integer variable ```A = 10``` and ```B = 20```, then
+<md-table-container>
+  <table md-table>
+    <thead md-head>
+      <tr md-row>
+        <th md-column>Operator</th>
+        <th md-column>Description</th>
+        <th md-column>Example</th>
+        </tr>
+    </thead>
+    <tbody md-body>
+      <tr md-row >
+        <td md-cell>+(Addition)</td>
+        <td md-cell>Adds values on either side of the operator.</td>
+        <td md-cell>A + B will give 30</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>-(Subtraction)</td>
+        <td md-cell>Subtracts right-hand operand from left-hand operand.</td>
+        <td md-cell>A - B will give -10</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>*(Multiplication)</td>
+        <td md-cell>Multiplies values on either side of the operator.</td>
+        <td md-cell>A * B will give 200</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>/(Division)</td>
+        <td md-cell>Divides left-hand operand by right-hand operand.</td>
+        <td md-cell>B / A will give 2</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>% (Modulus)</td>
+        <td md-cell>Divides left-hand operand by right-hand operand and returns remainder.</td>
+        <td md-cell>B % A will give 0</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>++(Increment)</td>
+        <td md-cell>Increases the value of operand by 1.</td>
+        <td md-cell>B++ gives 21</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>--(Decrement)</td>
+        <td md-cell>Decreases the value of operand by 1.</td>
+        <td md-cell>B-- gives 19</td>
+      </tr>
+    </tbody>
+  </table>
+</md-table-container>
