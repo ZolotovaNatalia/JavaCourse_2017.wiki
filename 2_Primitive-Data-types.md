@@ -44,6 +44,16 @@ All these types differ from each other by possible values and reserved area allo
         <td md-cell>8 bytes</td>
         <td md-cell>9,223,372,036,854,775,808 to 9,223,372,036,854,755,807</td>
       </tr>
+      <tr md-row >
+        <td md-cell>float</td>
+        <td md-cell>4 bytes</td>
+        <td md-cell>3.4e−038 to 3.4e+038</td>
+      </tr>
+      <tr md-row >
+        <td md-cell>double</td>
+        <td md-cell>8 bytes</td>
+        <td md-cell>1.7e−308 to 1.7e+038</td>
+      </tr>
     </tbody>
   </table>
 </md-table-container>
