@@ -58,20 +58,20 @@ You can do it in the method ```main()``` and print a result using ```System.out.
 
 For example: 
 ```
-	public static void main(String[] args){
-		int a = 1;
-		int b = 10;
-		double c = 12.59;
-		double d = 15.30;
-			
-		System.out.println(a + b);
-		System.out.println(a + d);
-		System.out.println(c + d);
+public static void main(String[] args){
+	int a = 1;
+	int b = 10;
+	double c = 12.59;
+	double d = 15.30;
 		
-		String name = "Pater";
-		int age = 10;
-		System.out.println("My name is " + name + ". I have " + age + " cats.");
-	}
+	System.out.println(a + b);
+	System.out.println(a - d);
+	System.out.println(c * d);
+	
+	String name = "Pater";
+	int age = 10;
+	System.out.println("My name is " + name + ". I have " + age + " cats.");
+}
 ```
 
 
