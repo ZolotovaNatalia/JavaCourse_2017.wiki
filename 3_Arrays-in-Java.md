@@ -80,7 +80,7 @@ For example:
 
 ```java
 public class MyFirstArray {
-	public static void main(String[] args) {
+        public static void main(String[] args) {
 		double[] myFirstArray = new double[5];
 		myFirstArray[0] = 0.56;
 		myFirstArray[1] = 1.35;
@@ -92,6 +92,7 @@ public class MyFirstArray {
 		System.out.println(myFirstArray[0]);
 		System.out.println(myFirstArray[3]);
 		System.out.println(myFirstArray[4]);
+                System.out.println(myFirstArray.length);
 	}
 }
 ```
