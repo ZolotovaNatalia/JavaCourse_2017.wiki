@@ -12,7 +12,7 @@ So far, you have been working with variables that keep only one value. The integ
 
 Arrays have a position number for each row. The positions in an array start at 0 and go up sequentially. Each position in the array can then hold a value. In the table above array position 0 is holding a value of 12, array position 1 is holding a value of 100, position 2 has a value of 2, and so on.
 
-To set up an array of number like that in the table above, you have to tell Java what kind of data is going in to your array (integers, strings, boolean values, etc). Then you give a name to your array and using a keyword ```new``` set up a new array object. In between the square brackets you need to determine the size of the array, also called length of the array, that shows Java how many elements should be there:
+To set up an array like that in the table above, you have to tell Java what kind of data is going in to your array (integers, strings, boolean values, etc). Then you give a name to your array and using a keyword ```new``` set up a new array object. In between the square brackets you need to determine the size of the array, also called length of the array, that shows Java how many elements should be there:
 
 ```java 
 int[ ] myArray = new int[6];
