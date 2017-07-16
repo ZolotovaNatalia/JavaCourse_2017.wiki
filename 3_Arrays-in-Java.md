@@ -102,4 +102,7 @@ For example:
 ```java 
 System.out.println(myFirstArray[5]);
 ```
-Create another array of another type and don't fill the last element. Print it out and see what value has the last element depending on the type. 
+Create another array of another type and don't fill the last element. Print it out and see what value has the last element depending on the type. For example, the array is of 5 String elements, filled only 4 of them and we print out the 5'th element (index 4):
+```java
+System.out.println(stringArray [4]);
+```
