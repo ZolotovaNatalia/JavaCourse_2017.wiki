@@ -18,8 +18,8 @@ For Windows see here a helper video : [how to install Sublime on Windows](https:
 
 For Mac OS: [how to install Sublime on Mac OS](https://www.youtube.com/watch?v=qnHX7PwTrs4)
 
-3) Download [Intellij IDE](https://www.jetbrains.com/idea/download/#section=windows)
+3) Download [Intellij IDEA](https://www.jetbrains.com/idea/download/#section=windows)
 
-For Windows : [how to install Intellij IDE on Windows](https://www.youtube.com/watch?v=rlwP0Lpls3c)
+For Windows : [how to install Intellij IDEA on Windows](https://www.youtube.com/watch?v=rlwP0Lpls3c)
 
-For Mac OS: [how to install Intellij IDE on Mac OS](https://www.youtube.com/watch?v=8BrZ7CMrNe8). Here you don't have to create a first project, but of course you can practice yourself using the instructions in the video.
+For Mac OS: [how to install Intellij IDEA on Mac OS](https://www.youtube.com/watch?v=8BrZ7CMrNe8). Here you don't have to create a first project, but of course you can practice yourself using the instructions in the video.
