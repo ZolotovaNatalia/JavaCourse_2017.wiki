@@ -28,6 +28,15 @@ Then you can start coding.
 After you finished, you can start to compile and execute your code.
 However, I recommend to compile the code as early as possible to find and fix compile errors right away.
 
+## Accessing the input arguments
+
+If you don't know yet, you can access the input arguments of your program by reading the array passed to your main method:
+```java
+public static void main(String[] args) {
+   String firstArgument = args[0]
+```
+Usually, you should not access the array without checking its length before since you might get an `ArrayIndexOutOfBoundsException`.
+
 ## Compilation and execution
 
 ```bash
