@@ -8,7 +8,7 @@ should print
 
 `hello world`
 
-This simple task covers concepts introduced in lecture 1-4:
+This simple task covers concepts introduced in lecture 1-3:
 * using variables
 * using loops
 * printing outputs to the console
