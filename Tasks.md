@@ -8,11 +8,13 @@ should print
 
 `hello world`
 
-This is a simple task to teach you how to
+This simple task covers concepts introduced in lecture 1-4:
+* using variables
+* using loops
+* printing outputs to the console
+
+However it will also teach you how to
 * read input arguments
-* use variables
-* use foreach loops
-* print outputs to the console
 * compile and execute your application
 * organize your project
 
