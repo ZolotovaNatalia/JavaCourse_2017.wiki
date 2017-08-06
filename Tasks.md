@@ -37,7 +37,7 @@ If you don't know yet, you can access the input arguments of your program by rea
 public static void main(String[] args) {
    String firstArgument = args[0]
 ```
-Usually, you should not access the array without checking its length before since you might get an `ArrayIndexOutOfBoundsException`.
+Usually, you should not access the array without checking its length before since you might get an `ArrayIndexOutOfBoundsException`. However, you won't need it in this exercise.
 
 ## Compilation and execution
 
