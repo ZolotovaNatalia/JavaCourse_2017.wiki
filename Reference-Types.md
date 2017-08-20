@@ -10,6 +10,3 @@ To resolve the problem like this we're going to structure our code around these 
 
 ### What are classes? 
 
-
-
-And the idea behind writing an object-oriented program to solve this problem, is that we're going to structure our code around these real-world concepts. So in order to build our code in this way that matches the real world, we're gonna design these things called classes, and what classes are, are just custom data types that we get to define to match the problem that we're trying to solve. Now of course you're familiar with classes, cuz you've been working with Java for some time now. But we're gonna talk about really the details of creating and using classes. So a class is a new kind of data that we the programmer get to define. 
